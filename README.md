@@ -1,15 +1,36 @@
-# Free tutorial files · Ressources gratuites · ملفات مجانية
+<h1 align="center">YouTube Resources</h1>
+<p align="center">
+  Free tutorial files · Ressources gratuites · ملفات تعليمية مجانية<br>
+  <a href="https://mahfoudh.dev">Mahfoudh Arous</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/mahfoudharous">Support on Ko-fi</a>
+</p>
 
 ## Robotic gripper · Pince robotique · ملقط آلي
 
-**[Download ZIP · Télécharger le ZIP · تحميل الملف](https://github.com/aladin002dz/youtube-resources/raw/refs/heads/main/Gripper.zip)**
+**[Download ZIP · Télécharger le ZIP · تحميل الملف](https://github.com/aladin002dz/youtube-resources/raw/refs/heads/main/Gripper.zip)** &nbsp; · &nbsp; Blender 5.3
 
-![Gripper closing, lifting a cube and separating into parts](preview.jpg)
+![The gripper closes around a cube, lifts it, then separates into its individual parts.](preview.jpg)
 
-**EN** — Extract the ZIP and open Gripper.blend in Blender 5.3. Press Space to play. Includes the Python script, prompts and a guide. The pickup is animated. Physical grip has not been tested.
+### English
 
-**FR** — Décompressez le ZIP et ouvrez Gripper.blend dans Blender 5.3. Appuyez sur Espace. Script Python, prompts et guide inclus. La prise est animée et reste à tester en conditions réelles.
+Extract the ZIP, open `Gripper.blend` in Blender 5.3 and press <kbd>Space</kbd> to play the animation. The archive also includes the Python script, prompts and a guide.
 
-**AR** — فكّ الضغط وافتح ملف Gripper.blend في بلندر 5.3 ثم اضغط مفتاح المسافة. يتضمن الملف سكربت بايثون والتعليمات ودليل الاستخدام. حركة الإمساك مبرمجة ولم تُختبر عمليًا.
+The lift is animated. The gripper’s ability to hold a real object hasn’t been tested.
 
-[Mahfoudh Arous](https://mahfoudh.dev)
+### Français
+
+Décompressez le fichier ZIP, ouvrez `Gripper.blend` dans Blender 5.3 et appuyez sur <kbd>Espace</kbd> pour lancer l’animation. L’archive contient aussi le script Python, les prompts et un guide.
+
+Le levage du cube est animé. La capacité de la pince à tenir un objet réel reste à tester.
+
+<h3 dir="rtl">العربية</h3>
+
+<p dir="rtl">فكّ ضغط الملف، ثم افتح <code>Gripper.blend</code> في بلندر 5.3 واضغط على <kbd>مفتاح المسافة</kbd> لتشغيل الحركة. يتضمّن الملف أيضًا سكربت بايثون ونصوص الأوامر ودليل الاستخدام.</p>
+
+<p dir="rtl">رُفع المكعّب في المشهد باستخدام التحريك. لم تُختبر بعد قدرة الملقط على الإمساك بجسم حقيقي.</p>
+
+---
+
+<p align="center">
+  <strong><a href="https://ko-fi.com/mahfoudharous">Support future tutorials · Soutenir les prochains tutos · ادعم الدروس القادمة</a></strong><br>
+  <a href="https://ko-fi.com/mahfoudharous">ko-fi.com/mahfoudharous</a>
+</p>
